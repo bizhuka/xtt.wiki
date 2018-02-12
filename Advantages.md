@@ -8,7 +8,7 @@
  `ZCL_XTT_PDF` - Adobe XML Form (*.xdp)
 
 * Report generating without OLE:\
-An applicaion server delivers a ready file\
+The SAP applicaion server delivers a ready file\
 No dangerous macro and security issues\
 Availability of background execution
 
@@ -17,4 +17,4 @@ Seperation of data representation from ABAP code (no methods as cell->set_bold(t
 Using familiar redactor as MS Word, MS Excel & Adobe LiveCycle Designer\
 No need to be XML guru and generate XML by yourself\
 Complete preservation of the original document formatting\
-Precreation of complex reporting tols such as pivot tables and charts
+Precreation of complex reporting objects such as pivot tables and charts
