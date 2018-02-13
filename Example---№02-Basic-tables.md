@@ -43,9 +43,8 @@ Data filling
 ```
 \
 \
-The final result for table\
-\
-\
+The final result for table
+***
 **Basic table example**
 
 |Caption	|	Group	|	Date	|	SUM1	|	SUM2
