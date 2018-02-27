@@ -48,6 +48,7 @@ The final result for table
 **Basic table example**
 Word & PDF
 
+
 |Caption	|	Group	|	Date	|	SUM1	|	SUM2
 |-------------|-------------|:---------|---------:|---------:|
 |<Caption 1 />	|	GRP C	|	43142	|	6758,57	|	5563,86|
@@ -60,5 +61,8 @@ Word & PDF
 |<Caption 8 />	|	GRP A	|	43144	|	6001,36	|	7509,6|
 |<Caption 9 />	|	GRP B	|	43143	|	9950,9	|	7487,59|
 
+\
+\
 All list objects in Excel with corresponding formulas would be properly zoomed.
+
 ![basic_table_01](https://user-images.githubusercontent.com/36256417/36720933-9d25ffa0-1bd3-11e8-9118-2d1981e683da.png)
