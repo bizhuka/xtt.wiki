@@ -15,7 +15,3 @@ Basic data types
 |`mask`|Use WRITE TO|
 |`as_is`|Do not escape XML symbols (can contain special chars <>&'..)|
 
-[[https://github.com/bizhuka/xtt/img/data_types_01.png]]
-[[/bizhuka/xtt/img/data_types_01.png]]
-[[/xtt/img/data_types_01.png]]
-[[/img/data_types_01.png]]
