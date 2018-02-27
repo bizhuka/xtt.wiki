@@ -21,6 +21,17 @@ The first 4 data types detected implicitly. But for the boolean and datetime you
 As you could see `;type=mask` addition can be used for material numbers to delete leading zeros and for the WBS elements use custom pattern for proper visualisation.
 
 ***
+
+There are also defined several constants which detects what kind of data you pass to `merge` method.
+* 'struct'
+* 'object'
+* 'table'
+* 'tree'
+
+As you can notice so far we passed only structures and tables to `merge` method.
+But also we can pass objets (they work exactly as structures) & and trees (for hierarchical output).
+
+***
 If you have in Excel
 * [List object](https://github.com/bizhuka/xtt/wiki/Example-%E2%84%9602-Basic-tables) & pivot tables based on them
 * Merged cells
