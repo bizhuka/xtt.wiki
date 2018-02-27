@@ -15,3 +15,4 @@ Basic data types
 |`mask`|Use WRITE TO|
 |`as_is`|Do not escape XML symbols (can contain special chars <>&'..)|
 
+![](https://user-images.githubusercontent.com/36256417/36714561-e68838dc-1bbc-11e8-8b5b-af4aedc46528.png)
