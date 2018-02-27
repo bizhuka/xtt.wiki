@@ -15,4 +15,7 @@ Basic data types
 |`mask`|Use WRITE TO|
 |`as_is`|Do not escape XML symbols (can contain special chars <>&'..)|
 
-![](https://user-images.githubusercontent.com/36256417/36714561-e68838dc-1bbc-11e8-8b5b-af4aedc46528.png)
+The first 4 data types detected implicitly. But for the boolean and datetime you have to specify type explicitly.
+![data_types_01.png](https://user-images.githubusercontent.com/36256417/36714561-e68838dc-1bbc-11e8-8b5b-af4aedc46528.png)
+
+As you could see `;type=mask` addition can be used for material numbers to delete leading zeros and for the WBS elements use custom pattern for proper visualisation.
