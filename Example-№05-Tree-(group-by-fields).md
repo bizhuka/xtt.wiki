@@ -49,5 +49,12 @@ and in the loop you can calculate whatever you need
   ENDLOOP.
 ```
 
+***
+In the template if you have different rows formatting for each level you can specify them by `;level=` and `;top=` additions.
+If subitems go after parental item just add `;top=X` for the level, otherwise `;top=` or just omit it.
 
 ![tree_01](https://user-images.githubusercontent.com/36256417/36728427-e8db6fc2-1bea-11e8-9f8b-e4d7f02b8b6f.png)
+Also if you specify outline level in the template it will be replicated in the final report for the corresponding items.
+
+The result look like in ALV GRID
+![tree_02](https://user-images.githubusercontent.com/36256417/36730046-43d74ffe-1bf0-11e8-9f7f-94e58116eba1.png)
