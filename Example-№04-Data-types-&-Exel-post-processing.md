@@ -37,6 +37,7 @@ If you have in Excel
 * Merged cells
 * Defined names
 * Formulas (with preceded $ sign)
-they would be 'streched' after data pasting in ZCL_XTT_EXCEL_XLSX class.
+
+They would be 'streched' after data pasting in ZCL_XTT_EXCEL_XLSX class.
 
 `In ZCL_XTT_EXCEL_XML only formulas & merged cells would be proccessed correctly`
