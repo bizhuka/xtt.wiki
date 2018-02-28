@@ -16,7 +16,7 @@ Basic data types
 |`as_is`|Do not escape XML symbols (can contain special chars <>&'..)|
 
 The first 4 data types detected implicitly. But for the boolean and datetime you have to specify type explicitly.
-![data_types_01.png](https://user-images.githubusercontent.com/36256417/36714561-e68838dc-1bbc-11e8-8b5b-af4aedc46528.png)
+![data_types_01.png](https://github.com/bizhuka/xtt/blob/master/img/data_types_01.png?raw=true)
 
 As you could see `;type=mask` addition can be used for material numbers to delete leading zeros and for the WBS elements use custom pattern for proper visualisation.
 
@@ -33,7 +33,7 @@ But also we can pass objets (they work exactly as structures) & and trees (for h
 
 ***
 If you have in Excel
-* [List object](https://github.com/bizhuka/xtt/blob/master/img/data_types_01.png?raw=true) & pivot tables based on them
+* [List object](https://github.com/bizhuka/xtt/wiki/Example-%E2%84%9602-Basic-tables) & pivot tables based on them
 * Merged cells
 * Defined names
 * Formulas (with preceded $ sign)
