@@ -1,7 +1,7 @@
 If you have ordinary table with simple totals you should use abap internal tables.\
 But if you also have to display subtotals and other hierarchical structures it's better to use `trees`.\
 There are 2 methods to create trees. In this page I'll try to explain the first one `TREE_CREATE`.\
-About the `TREE_CREATE_RELAT` you can read in the follwing page.
+About the `TREE_CREATE_RELAT` you can read in the [follwing page](https://github.com/bizhuka/xtt/wiki/Example-%E2%84%9606-Tree-(group-by-field-relations)).
 
 ### TREE_CREATE
 ```abap
