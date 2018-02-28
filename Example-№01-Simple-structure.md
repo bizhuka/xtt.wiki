@@ -1,4 +1,4 @@
-The easiest way to send elementary data to a reaport is to pass them by a structure
+The easiest way to send elementary data to a report is to pass them by a structure
 ```abap
     " Document structure
     BEGIN OF ts_root,
