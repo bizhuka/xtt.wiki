@@ -32,10 +32,18 @@ If you decided to call a macro within SAP gui you should use special pbo event h
 ```
 here you can call the same macro
 ```abap
+METHOD on_pbo_07.
   CALL METHOD OF io_app_obj 'Run'
     EXPORTING
       #1 = 'MAIN.start'
       #2 = 'From SAP'.
+
+  " OR Call OLE like that
+  SET PROPERTY OF io_app_obj 'StatusBar' = 'OLE Call'.
+
+  GET PROPERTY OF io_app_obj 'Charts' = lv_charts.
+  CALL METHOD OF lv_charts 'Add'.
+ENDMETHOD.
 ```
 The bad news this approach depends on VBA security level. And in general do not work.
 Because of that more stable method is to handle with raw XLM. It's not so difficult as it sounds.
