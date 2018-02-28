@@ -65,4 +65,4 @@ Word & PDF
 \
 All list objects in Excel with corresponding formulas would be properly zoomed.
 
-![basic_table_01](https://user-images.githubusercontent.com/36256417/36720933-9d25ffa0-1bd3-11e8-9118-2d1981e683da.png)
+![](xtt/img/basic_table_01.png)
