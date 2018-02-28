@@ -33,7 +33,7 @@ But also we can pass objets (they work exactly as structures) & and trees (for h
 
 ***
 If you have in Excel
-* [List object](https://github.com/bizhuka/xtt/wiki/Example-%E2%84%9602-Basic-tables) & pivot tables based on them
+* [List object](https://github.com/bizhuka/xtt/blob/master/img/data_types_01.png?raw=true) & pivot tables based on them
 * Merged cells
 * Defined names
 * Formulas (with preceded $ sign)
