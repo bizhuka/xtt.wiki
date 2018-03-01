@@ -16,7 +16,7 @@ Basic data types
 |`as_is`|Do not escape XML symbols (can contain special chars <>&'..)|
 
 The first 4 data types detected implicitly. But for the boolean and datetime you have to specify type explicitly.
-![data_types_01.png](https://github.com/bizhuka/xtt/blob/master/img/data_types_01.png?raw=true)
+![data_types_01.png](img/data_types_01.png?raw=true)
 
 As you could see `;type=mask` addition can be used for material numbers to delete leading zeros and for the WBS elements use custom pattern for proper visualisation.
 
