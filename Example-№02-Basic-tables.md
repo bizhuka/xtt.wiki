@@ -65,10 +65,9 @@ Word & PDF
 \
 All list objects in Excel with corresponding formulas would be properly zoomed.
 22
-<img src='test.jpg'>
+<img src='img/basic_table_01.png'>
 
-33
-<img src='basic_table_01.png'>
+
 
 44
-[[basic_table_01.png]]
+[[img/basic_table_01.png]]
