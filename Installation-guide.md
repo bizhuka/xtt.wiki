@@ -14,6 +14,6 @@ then download zip file
 
 ![](img/guide_zip.png)
 
-create offline project and load the zip file
+create offline project and import the zip file
 ![](img/guide_offline.png)
 ***
