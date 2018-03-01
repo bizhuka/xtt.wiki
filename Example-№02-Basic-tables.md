@@ -64,7 +64,9 @@ Word & PDF
 \
 \
 All list objects in Excel with corresponding formulas would be properly zoomed.
+33
 
-![](//img/basic_table_01.png)
+![](foo.jpg)
 
+44
 [[foo.jpg]]
