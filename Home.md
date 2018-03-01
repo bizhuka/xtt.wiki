@@ -1,3 +1,8 @@
+
+1
+1
+1
+1
 * [Advantages](Advantages)
 * [Example №01 Simple structure](Example-%E2%84%9601-Simple-structure)
 * [Example №02 Basic tables](Example-%E2%84%9602-Basic-tables)
