@@ -2,7 +2,7 @@
 Install [abapgit](http://docs.abapgit.org/guide-install.html)
 
 ***
-If do not know the proxy parameters for ZABAPGIT_TEST_SSL\
+If you do not know the proxy parameters for ZABAPGIT_TEST_SSL\
 \
 or you don't have permission to add certificates in STRUST\
 \
