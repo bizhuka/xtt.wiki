@@ -1,4 +1,4 @@
-Maybe trees based on [subtotals](https://github.com/bizhuka/xtt/wiki/Example-%E2%84%9605-Tree-(group-by-fields)) are more common, in sap there are some other hierarchical data like WBS elements or HR organizational units.\
+Maybe trees based on [subtotals](Example-%E2%84%9605-Tree-(group-by-fields)) are more common, in sap there are some other hierarchical data like WBS elements or HR organizational units.\
 For this kind of data when number of sublevels are unknown and there is only relation `parent - child` you can call the method `TREE_CREATE_RELAT`.
 
 ### Folders hierarchy
@@ -42,4 +42,4 @@ ENDMETHOD.
 ```
 
 Outline level also would copy to subitems
-![](https://github.com/bizhuka/xtt/blob/master/img/tree_03.png?raw=true)
+![](img/tree_03.png)
