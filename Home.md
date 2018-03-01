@@ -1,17 +1,3 @@
-
-1
-1
-1
-1
-<<<<<<< HEAD
-123
-12
-31
-23213
-213
-
-=======
->>>>>>> ec53dddcf47d570758766824bbb9a94fa2c0d727
 * [Advantages](Advantages)
 * [Example №01 Simple structure](Example-%E2%84%9601-Simple-structure)
 * [Example №02 Basic tables](Example-%E2%84%9602-Basic-tables)
