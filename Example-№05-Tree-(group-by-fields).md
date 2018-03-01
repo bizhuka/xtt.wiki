@@ -53,8 +53,8 @@ and in the loop you can calculate whatever you need
 In the template if you have different rows formatting for each level you can specify them by `;level=` and `;top=` additions.
 If subitems go after parental item just add `;top=X` for the level, otherwise `;top=` or just omit it.
 
-![tree_01](img/tree_01.png?raw=true)
+![tree_01](img/tree_01.png)
 Also if you specify outline level in the template it will be replicated in the final report for the corresponding items.
 
 The result look like in ALV GRID
-![tree_02](img/tree_02.png?raw=true)
+![tree_02](img/tree_02.png)
