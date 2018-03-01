@@ -1,6 +1,7 @@
-First of all install [abapgit](http://docs.abapgit.org/guide-install.html)
+***
+Install [abapgit](http://docs.abapgit.org/guide-install.html)
 
-
+***
 If do not know the proxy parameters for ZABAPGIT_TEST_SSL
 
 or you don't have permission to add certificates in STRUST
@@ -12,3 +13,4 @@ ssl/ciphersuites = 135:PFS:HIGH::EC_P256:EC_HIGH
 
 then download zip file
 ![](img/guide_zip.png)
+***
