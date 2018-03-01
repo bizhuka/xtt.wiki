@@ -13,4 +13,7 @@ ssl/ciphersuites = 135:PFS:HIGH::EC_P256:EC_HIGH
 then download zip file
 
 ![](img/guide_zip.png)
+
+create offline project and load the zip file
+![](img/guide_offline.png)
 ***
