@@ -1,5 +1,5 @@
 * [Advantages](https://github.com/bizhuka/xtt/wiki/Advantages)
-* [Example №01 Simple structure](https://github.com/bizhuka/xtt/wiki/Example-%E2%84%9601-Simple-structure)
+* [Example №01 Simple structure](Example-%E2%84%9601-Simple-structure)
 * [Example №02 Basic tables](https://github.com/bizhuka/xtt/wiki/Example-%E2%84%9602-Basic-tables)
 * [Example №03 Nested blocks](https://github.com/bizhuka/xtt/wiki/Example-%E2%84%9603-Nested-blocks)
 * [Example №04 Data types & Exel post processing](https://github.com/bizhuka/xtt/wiki/Example-%E2%84%9604-Data-types-&-Exel-post-processing)
