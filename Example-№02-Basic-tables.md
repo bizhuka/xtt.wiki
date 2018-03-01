@@ -67,7 +67,7 @@ All list objects in Excel with corresponding formulas would be properly zoomed.
 22
 <img src='img/basic_table_01.png'>
 
-
+![](img/basic_table_01.png)
 
 44
-[[img/basic_table_01.png]]
+[[]]
