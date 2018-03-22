@@ -46,7 +46,7 @@ METHOD on_pbo_07.
 ENDMETHOD.
 ```
 The bad news this approach depends on VBA security level. And in general do not work.
-Because of that more stable method is to handle with raw XLM. It's not so difficult as it sounds.
+Because of that more stable method is to handle with raw XML. It's not so difficult as it sounds.
 
 ## PREPARE_RAW event (recommended)
 For 3 ms office formats (Xml Spreadsheet 2003, Word XML Document, Word XML 2003 Document) and Adobe xdp format everything is straightforward.
