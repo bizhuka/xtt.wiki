@@ -20,7 +20,7 @@ The main difference in the template itself.
 ![](img/dir_column_02.png)
 * Tree
 
-![](dir_column_01.png)
+![](img/dir_column_01.png)
 
 The result will appear like that
 * Table
