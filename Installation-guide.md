@@ -1,6 +1,10 @@
 ***
 Install [abapgit](http://docs.abapgit.org/guide-install.html)
+and follow the links
 
+![](img/guide_explore.png)
+
+![](img/guide_clone.png)
 ***
 If you do not know the proxy parameters for ZABAPGIT_TEST_SSL\
 \
