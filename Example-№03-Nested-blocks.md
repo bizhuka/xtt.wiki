@@ -16,7 +16,7 @@ That's why you have to  define nested blocks (table of tables etc) very carefull
 ro_xtt->merge( is_block = lt_root iv_block_name = 'R' ).
 ```
 
-If you pass the whole table as a paramter to `merge` method the bounds for
+If you pass the whole table as a parameter to `merge` method the bounds for
 `ZCL_XTT_WORD_DOCX`, `ZCL_XTT_EXCEL_XML` and `ZCL_XTT_PDF` will be the entire document. For the `ZCL_XTT_EXCEL_XML` the bounds will be a spreadsheet.
 
 For MS Word the {R} bounds will be the document itself with trailing 'Page Break'
