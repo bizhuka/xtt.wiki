@@ -27,7 +27,7 @@ Integer        **_{R-INT}_**\
 Bottom: **_{R-BOTTOM}_**
 ***
 \
- XTT code for initilization will be the same all the time:
+ XTT code for initialization will be the same all the time:
 ```abap
   " Info about template (Use ZCL_XTT_FILE_OAOR for tr. OAOR)
   CREATE OBJECT:
