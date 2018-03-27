@@ -1,4 +1,4 @@
-For MS Excel data types could be crutial, since most of the formulas depends on cell's type.
+For MS Excel data types could be crucial, since most of the formulas depends on cell's type.
 In `ZCL_XTT_REPLACE_BLOCK` attributes you can find the following declaretions.
 
 Basic data types
