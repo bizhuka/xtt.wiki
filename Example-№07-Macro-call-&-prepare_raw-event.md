@@ -19,7 +19,7 @@ after that you can call a macro by name
       #1 = 'MAIN.start'
       #2 = 'From SAP'.
 ```
-This way of calling a macro works regardles of VBA security level. 
+This way of calling a macro works regardless of VBA security level. 
 
 * SHOW\
 If you decided to call a macro within SAP gui you should use special pbo event handler.
