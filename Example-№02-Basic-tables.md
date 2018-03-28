@@ -23,13 +23,9 @@ Where **tt_rand_data** is a standard table
       tt_rand_data TYPE STANDARD TABLE OF ts_rand_data WITH DEFAULT KEY,
 ```
 The template
-***
-**Basic table example**
 
-|Caption      | Group       |Date      | SUM1     | SUM 2    |
-|-------------|-------------|:---------|---------:|---------:|
-|{R-T-CAPTION}| {R-T-GROUP} |{R-T-DATE}|{R-T-SUM1}|{R-T-SUM2}|
-***
+![](img/basic_table_templ.png)
+
 The pattern for rows can take several rows (From row with first **{R-T}** to the last one)\
 \
 Data filling
@@ -43,25 +39,9 @@ Data filling
 ```
 \
 \
-The final result for table
-***
-**Basic table example**
-Word & PDF
+The final result for MS Word
 
+![](img/basic_table_word.png)
 
-|Caption	|	Group	|	Date	|	SUM1	|	SUM2
-|-------------|-------------|:---------|---------:|---------:|
-|<Caption 1 />	|	GRP C	|	43142	|	6758,57	|	5563,86|
-|<Caption 2 />	|	GRP A	|	43144	|	982,68	|	9927,07|
-|<Caption 3 />	|	GRP C	|	43142	|	6836,72	|	7795,09|
-|<Caption 4 />	|	GRP C	|	43142	|	4038,64	|	7742,85|
-|<Caption 5 />	|	GRP A	|	43144	|	7630,05	|	6014,38|
-|<Caption 6 />	|	GRP C	|	43142	|	5746,69	|	1997,34|
-|<Caption 7 />	|	GRP C	|	43142	|	471,62	|	6510,54|
-|<Caption 8 />	|	GRP A	|	43144	|	6001,36	|	7509,6|
-|<Caption 9 />	|	GRP B	|	43143	|	9950,9	|	7487,59|
-
-\
-\
 All list objects in Excel with corresponding formulas would be properly zoomed.
 ![](img/basic_table_01.png)
