@@ -54,3 +54,5 @@ Integer        **_3_**\
 Bottom: **_bottom_**\
 \
 All text formatting within **{}** remains the same
+** In a word, a block that looks the same can consist of several with the same formatting. **
+To exclude such a case, you need to copy the block from {} to notepad, copy it and paste it back
