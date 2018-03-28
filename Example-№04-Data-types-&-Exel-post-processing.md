@@ -38,7 +38,7 @@ If you have in Excel
 * Defined names
 * Formulas (with preceded $ sign)
 
-They would be 'streched' after data pasting in ZCL_XTT_EXCEL_XLSX class.
+They would be 'streched' after data pasting in `ZCL_XTT_EXCEL_XLSX` class.
 
-In `ZCL_XTT_EXCEL_XML` only formulas & merged cells would be proccessed correctly
+In `ZCL_XTT_EXCEL_XML` only formulas & merged cells would be proccessed correctly\
 Since relative references are used in the internal XML (unlike xlsx), there is no need in $ sign.
