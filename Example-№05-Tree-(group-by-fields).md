@@ -35,7 +35,7 @@ first of all in the handler you have to cast data to original data types
     <ls_data>     TYPE ts_tree_05,
     <ls_sub_data> TYPE ts_tree_05.
 
-  " Cast to specefic data
+  " Cast to specific data
   ASSIGN:
    ir_data->*        TO <ls_data>,
    ir_sub_data->*    TO <lt_sub_data>.
