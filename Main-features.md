@@ -1,5 +1,3 @@
-### Main features of XTT
-
 * Various classes for different purposes:\
  `ZCL_XTT_EXCEL_XLSX` - Excel Workbook (*.xlsx), Excel Macro-Enabled Workbook (*.xlsm)\
  `ZCL_XTT_EXCEL_XML` - Xml Spreadsheet 2003 (*.xml)\
