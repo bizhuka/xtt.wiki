@@ -1,5 +1,5 @@
 * [Installation guide](Installation-guide)
-* [Advantages](Advantages)
+* [Main features](Main-features)
 
 ### Transaction or program Z_XXT_INDEX
 * [Example №01 Simple structure](Example-%E2%84%9601-Simple-structure)
