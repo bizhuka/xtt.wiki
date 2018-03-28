@@ -32,5 +32,5 @@ And after data replication each ts_root row will be a single sheet
 
 ![](img/nested_bl_2003_res.png)
 
-I want to emphasize that TITLE is not a key word. This is just a structure field, not more than
+I want to emphasize that **TITLE** is not a key word. This is just a structure field, not more than
 
