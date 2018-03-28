@@ -20,31 +20,17 @@ If you pass the whole table as a parameter to `merge` method the bounds for
 `ZCL_XTT_WORD_DOCX`, `ZCL_XTT_EXCEL_XML` and `ZCL_XTT_PDF` will be the entire document. For the `ZCL_XTT_EXCEL_XML` the bounds will be a spreadsheet.
 
 For MS Word the {R} bounds will be the document itself with trailing 'Page Break'
-***
-Title for new page: {R-TITLE}\
-...\
-Bottom {R-BOTTOM}\
-...................................Page Break...................................
-***
 And {R-T} bounds will be 1 row without header
 
-|Caption      | Group       |Date      | SUM1     | SUM 2    |
-|-------------|-------------|:---------|---------:|---------:|
-|{R-T-CAPTION}| {R-T-GROUP} |{R-T-DATE}|{R-T-SUM1}|{R-T-SUM2}| 
+![](img/nested_bl_word_templ.png)
 
-
-\
-\
-\
-\
 As for 'Xml Spreadsheet 2003' format {R} bounds will be middle sheet
 
-|First sheet      | _{R-TITLE}_      |Last sheet      |
-|-------------|-------------|:---------|
+![](img/nested_bl_2003_templ.png)
 
 And after data replication each ts_root row will be a single sheet
 
-|First sheet      | _Title 1_      | _Title 2_      | _Title 3_  |Last sheet |
-|-------------|-------------|-------------|-------------|:---------|
+![](img/nested_bl_2003_res.png)
 
+I want to emphasize that TITLE is not a key word. This is just a structure field, not more than
 
