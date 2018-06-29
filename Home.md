@@ -2,7 +2,7 @@
 |-------------|-------------|
 |[Installation guide](Installation-guide)| [Инструкция по установке](Инструкция-по-установке) |
 |[Main features](Main-features)| [Ключевые особенности](Ключевые-особенности)  |
-| tr. Z_XXT_INDEX | тр. Z_XXT_INDEX |
+| tr. Z_XTT_INDEX | тр. Z_XTT_INDEX |
 | [Example №01 Simple structure](Example-%E2%84%9601-Simple-structure) | [Пример №01 Вывод простой структуры](Пример-№01-Вывод-простой-структуры) |
 | [Example №02 Basic tables](Example-%E2%84%9602-Basic-tables) | [Пример №02 Вывод простой таблицы](Пример-№02-Вывод-простой-таблицы) |
 | [Example №03 Nested blocks](Example-%E2%84%9603-Nested-blocks) | [Пример №03 Вложенные блоки](Пример-№03-Вложенные-блоки) |
