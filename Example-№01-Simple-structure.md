@@ -56,4 +56,13 @@ Bottom: **_bottom_**\
 All text formatting within **{}** remains the same.
 
 **In a word, a block that looks the same can consist of several with the same formatting.**\
-To exclude such a case, you need to copy the block from {} to notepad, copy it and paste it back
+\
+~~To exclude such a case, you need to copy the block from {} to notepad, copy it and paste it back~~
+
+From new version **ZCL_XTT_WORD_DOCX** & **ZCL_XTT_WORD_XML** classes in such cases
+
+![](img/01_word_part_text.png)
+
+would use a style of the first part 
+
+![](img/01_word_part_text_f.png)
