@@ -13,3 +13,4 @@
 | [Example №06 Tree (group by field relations)](Example-%E2%84%9606-Tree-(group-by-field-relations)) | [Пример №06 Деревья (на основе связи родитель дочерний)](Пример-№06-Деревья-(на-основе-связи-родитель-дочерний)) |
 | [Example №07 Macro call & prepare_raw event](Example-%E2%84%9607-Macro-call-&-prepare_raw-event) | [Пример №07 Вызов макроса и событие prepare_raw](Пример-№07-Вызов-макроса-и-событие-prepare_raw) |
 | [Example №08 ;direction=column addition](Example-%E2%84%9608-;direction=column-addition) | [Пример №08 Дополнение ;direction=column](Пример-№08-Дополнение-;direction=column) |
+| <td colspan="2">[Example №09 Dynamic table (tree)](Example-%E2%84%9609-Dynamic-table) |
