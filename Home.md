@@ -1,16 +1,16 @@
 | English| Русский |
 |-------------|-------------|
-|[Installation guide](Installation-guide)| [Инструкция по установке](Инструкция-по-установке) |
-|[Main features](Main-features)| [Ключевые особенности](Ключевые-особенности)  |
+|[Installation guide](https://github.com/bizhuka/xtt/blob/master/info/Installation-guide-en.md)| [Инструкция по установке](https://github.com/bizhuka/xtt/blob/master/info/Installation-guide-ru.md)|
+|[Main features](https://github.com/bizhuka/xtt/blob/master/info/Main-features-en.md)| [Ключевые особенности](https://github.com/bizhuka/xtt/blob/master/info/Main-features-ru.md)  |
 | tr. Z_XTT_INDEX | тр. Z_XTT_INDEX |
-| [Example №01 Simple structure](Example-%E2%84%9601-Simple-structure) | [Пример №01 Вывод простой структуры](Пример-№01-Вывод-простой-структуры) |
-| [Example №02 Basic tables](Example-%E2%84%9602-Basic-tables) | [Пример №02 Вывод простой таблицы](Пример-№02-Вывод-простой-таблицы) |
-| [Example №03 Nested blocks](Example-%E2%84%9603-Nested-blocks) | [Пример №03 Вложенные блоки](Пример-№03-Вложенные-блоки) |
-| [Example №04 Data types & Excel post processing](Example-%E2%84%9604-Data-types-&-Excel-post-processing) | [Пример №04 Типы данных и пост обработка Excel](Пример-№04-Типы-данных-и-пост-обработка-Excel) |
-| [Example №05 Tree (group by fields)](Example-%E2%84%9605-Tree-(group-by-fields)) | [Пример №05 Деревья (группировка по полям)](Пример-№05-Деревья-(группировка-по-полям)) |
-| [Example №05_co Output level by condition](Example-№05_co-Output-level-by-condition) |[Пример №05_co Вывод уровня по условию](Пример-№05_co-Вывод-уровня-по-условию) |
-| [Example №05_fm Aggregation functions](Example-№05_fm-Aggregation-functions) |[Пример №05_fm Функции агрегации](Пример-№05_fm-Функции-агрегации) |
-| [Example №06 Tree (group by field relations)](Example-%E2%84%9606-Tree-(group-by-field-relations)) | [Пример №06 Деревья (на основе связи родитель дочерний)](Пример-№06-Деревья-(на-основе-связи-родитель-дочерний)) |
-| [Example №07 Macro call & prepare_raw event](Example-%E2%84%9607-Macro-call-&-prepare_raw-event) | [Пример №07 Вызов макроса и событие prepare_raw](Пример-№07-Вызов-макроса-и-событие-prepare_raw) |
-| [Example №08 ;direction=column addition](Example-%E2%84%9608-;direction=column-addition) | [Пример №08 Дополнение ;direction=column](Пример-№08-Дополнение-;direction=column) |
-| [Example №09 Dynamic table (tree)](Example-%E2%84%9609-Dynamic-table) | [Пример №09 Динамическая таблица (дерево)](Пример-№09-Динамическая-таблица) |
+| [Example №01 Simple structure](https://github.com/bizhuka/xtt/blob/master/info/Example-01-Simple-structure-en.md)| [Пример №01 Вывод простой структуры](https://github.com/bizhuka/xtt/blob/master/info/Example-01-Simple-structure-ru.md)|
+| [Example №02 Basic tables](https://github.com/bizhuka/xtt/blob/master/info/Example-02-Basic-tables-en.md)| [Пример №02 Вывод простой таблицы](https://github.com/bizhuka/xtt/blob/master/info/Example-02-Basic-tables-ru.md)|
+| [Example №03 Nested blocks](https://github.com/bizhuka/xtt/blob/master/info/Example-03-Nested-blocks-en.md)| [Пример №03 Вложенные блоки](https://github.com/bizhuka/xtt/blob/master/info/Example-03-Nested-blocks-ru.md)|
+| [Example №04 Data types & Excel post processing](https://github.com/bizhuka/xtt/blob/master/info/Example-04-Data-types-en.md)| [Пример №04 Типы данных и пост обработка Excel](https://github.com/bizhuka/xtt/blob/master/info/Example-04-Data-types-ru.md)|
+| [Example №05 Tree (group by fields)](https://github.com/bizhuka/xtt/blob/master/info/Example-05-01-Tree-en.md)| [Пример №05 Деревья (группировка по полям)](https://github.com/bizhuka/xtt/blob/master/info/Example-05-01-Tree-ru.md)|
+| [Example №05_co Output level by condition](https://github.com/bizhuka/xtt/blob/master/info/Example-05-02-Tree-en.md)|[Пример №05_co Вывод уровня по условию](https://github.com/bizhuka/xtt/blob/master/info/Example-05-02-Tree-ru.md)|
+| [Example №05_fm Aggregation functions](https://github.com/bizhuka/xtt/blob/master/info/Example-05-03-Tree-en.md)|[Пример №05_fm Функции агрегации](https://github.com/bizhuka/xtt/blob/master/info/Example-05-03-Tree-ru.md)|
+| [Example №06 Tree (group by field relations)](https://github.com/bizhuka/xtt/blob/master/info/Example-06-Tree-en.md)| [Пример №06 Деревья (на основе связи родитель дочерний)](https://github.com/bizhuka/xtt/blob/master/info/Example-06-Tree-ru.md)|
+| [Example №07 Macro call & prepare_raw event](https://github.com/bizhuka/xtt/blob/master/info/Example-07-Macro-en.md)| [Пример №07 Вызов макроса и событие prepare_raw](https://github.com/bizhuka/xtt/blob/master/info/Example-07-Macro-ru.md)|
+| [Example №08 ;direction=column addition](https://github.com/bizhuka/xtt/blob/master/info/Example-08-direction-en.md)| [Пример №08 Дополнение ;direction=column](https://github.com/bizhuka/xtt/blob/master/info/Example-08-direction-ru.md)|
+| [Example №09 Dynamic table (tree)](https://github.com/bizhuka/xtt/blob/master/info/Example-09-Dynamic-table-en.md)| [Пример №09 Динамическая таблица (дерево)](https://github.com/bizhuka/xtt/blob/master/info/Example-09-Dynamic-table-ru.md)|
